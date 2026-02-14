@@ -12,9 +12,9 @@ O **MoveON** é um aplicativo SaaS de mobilidade urbana projetado para dar total
 <p align="center">
   <img src="screenshots/login.jpeg" width="30%" alt="Tela de Login">
   &nbsp; &nbsp;
-  <img src="screenshots/agendados.png" width="30%" alt="Painel de Corridas Agendadas">
+  <img src="screenshots/agendados.PNG" width="30%" alt="Painel de Corridas Agendadas">
   &nbsp; &nbsp;
-  <img src="screenshots/em-rota.png" width="30%" alt="Painel de Corridas Para Rotas">
+  <img src="screenshots/em-rota.PNG" width="30%" alt="Painel de Corridas Para Rotas">
 </p>
 
 ##  Funcionalidades Principais (Versão 1.0)
